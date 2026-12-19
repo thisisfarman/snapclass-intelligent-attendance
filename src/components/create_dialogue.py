@@ -25,7 +25,7 @@ def create_subject_dialogue(teacher_id):
             
 @st.dialog('Share class link')       
 def share_subject_dialog(subject_nsme,subject_code):
-    app_domain="http://localhost:8501/"
+    app_domain='snapclass-intelligence.streamlit.app'
     join_url=f"{app_domain}?join-code={subject_code}"
     st.header('Scan to Join')
     qr=segno.make(join_url)

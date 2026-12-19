@@ -205,7 +205,7 @@ def student_screen():
             shortcut="control+backspace",
         ):
 
-            st.session_state["login_type"] = None
+            st.session_state.login_type = None
             st.session_state.show_registration = False
             st.rerun()
 

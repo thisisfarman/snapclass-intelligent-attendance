@@ -254,7 +254,7 @@ def teacher_screen_login():
             type="secondary",
             key="teacher_login_home_btn"
         ):
-            st.session_state.current_page = "home"
+            st.session_state.login_type = 'home'
             st.rerun()
 
     st.header(
