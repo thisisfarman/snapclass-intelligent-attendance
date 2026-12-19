@@ -1,3 +1,4 @@
+streamlit
 numpy
 pandas
 #face recognization
@@ -12,6 +13,7 @@ bcrypt
 segno
 # image preprocessing,flip,resize,change colour
 pillow
-streamlit
 
 
+librosa
+webrtcvad-wheels
